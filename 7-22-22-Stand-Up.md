@@ -1,4 +1,4 @@
-Sprint Goal: Develop an application that simulates an expense reimbursement system.
+**Sprint Goal:** Develop an application that simulates an expense reimbursement system.
 
 **Jamison**
 * Workload: defining Employee Model
