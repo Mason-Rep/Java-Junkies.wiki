@@ -1,35 +1,35 @@
-# Sprint Goal: Build and deploy an web application with at least 1 third party integration and a user interface using HTML/CSS/JS.
+## Sprint Goal: Build and deploy an web application with at least 1 third party integration and a user interface using HTML/CSS/JS.
 
-## Jamison
-### Workload: 
+### Jamison
+Workload: 
 * working on ERD, fks, pks
-### Progress: 
+Progress: 
 * some sql is written
-### Roadblocks: 
+Roadblocks: 
 * sql script needs review
 
-## Mason
-### Workload: 
+### Mason
+Workload: 
 * compare alazar's html/css/js, 
 * revature portfolio
-### Progress: 
+Progress: 
 * made rough draft of web page
-### Roadblocks: 
+Roadblocks: 
 * merging with alazar's progress
 
-## Kandace
-### Workload: 
+### Kandace
+Workload: 
 * revature portfolios
 * app services and repos
-### Progress: 
+Progress: 
 * some data modeling done in java
-### Roadblocks: 
+Roadblocks: 
 * codebuild and copdepipeline
 
-## Alazar
-### Workload: 
+### Alazar
+Workload: 
 * integrating yelp and google maps api
-### Progress: 
+Progress: 
 * some html functionality completed
-### Roadblocks: 
+Roadblocks: 
 * learn how to use intellij
