@@ -1,35 +1,35 @@
 ## Sprint Goal: Build and deploy an web application with at least 1 third party integration and a user interface using HTML/CSS/JS.
 
 ### Jamison
-Workload: 
-* working on ERD, fks, pks
-Progress: 
-* some sql is written
-Roadblocks: 
-* sql script needs review
+1. Workload: 
+* working on services
+2. Progress: 
+* finished ERD and models
+2. Roadblocks: 
+* research spring boot
 
 ### Mason
-Workload: 
-* compare alazar's html/css/js, 
-* revature portfolio
-Progress: 
-* made rough draft of web page
-Roadblocks: 
-* merging with alazar's progress
+1. Workload: 
+* working with alazar to set up index.html
+2. Progress: 
+* finished html prototype
+* finished revature portfolio
+3. Roadblocks: 
+* none
 
 ### Kandace
-Workload: 
+1. Workload: 
 * revature portfolios
-* app services and repos
-Progress: 
-* some data modeling done in java
-Roadblocks: 
+* app repos and controller
+2. Progress: 
+* finished modeling and entity relationships in java
+3. Roadblocks: 
 * codebuild and copdepipeline
 
 ### Alazar
-Workload: 
-* integrating yelp and google maps api
-Progress: 
-* some html functionality completed
-Roadblocks: 
-* learn how to use intellij
+1. Workload: 
+* working on local host
+2. Progress: 
+* no progress
+3. Roadblocks: 
+* research on setting up restaurant and linking to local host
