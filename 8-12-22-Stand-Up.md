@@ -1,6 +1,6 @@
-## Sprint Goal: Build and deploy an web application with at least 1 third party integration and a user interface using HTML/CSS/JS.
+### Sprint Goal: Build and deploy an web application with at least 1 third party integration and a user interface using HTML/CSS/JS.
 
-### Jamison
+###### Jamison
 1. Workload: 
 * working on services
 2. Progress: 
@@ -8,7 +8,7 @@
 3. Roadblocks: 
 * research spring boot
 
-### Mason
+###### Mason
 1. Workload: 
 * working with alazar to set up index.html
 2. Progress: 
@@ -17,7 +17,7 @@
 3. Roadblocks: 
 * none
 
-### Kandace
+###### Kandace
 1. Workload: 
 * revature portfolios
 * app repos and controller
@@ -26,7 +26,7 @@
 3. Roadblocks: 
 * codebuild and copdepipeline
 
-### Alazar
+###### Alazar
 1. Workload: 
 * working on local host
 2. Progress: 
