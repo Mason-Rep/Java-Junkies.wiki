@@ -5,7 +5,7 @@
 * working on services
 2. Progress: 
 * finished ERD and models
-2. Roadblocks: 
+3. Roadblocks: 
 * research spring boot
 
 ### Mason
