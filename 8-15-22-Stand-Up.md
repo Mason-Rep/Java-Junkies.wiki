@@ -16,7 +16,7 @@
 ###### Roadblocks:
 * none
 
-####Kandace
+#### Kandace
 ###### Workload:
 * user, admin, and reservation controller
 * unit and integration testing
