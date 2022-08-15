@@ -1,34 +1,34 @@
 **Sprint Goal**: Build and deploy an web application with at least 1 third party integration and a user interface using HTML/CSS/JS.
 
-####Jamison
-Workload:
+#### Jamison
+###### Workload:
 * restaurant and review controllers
-Progress:
+###### Progress:
 * restaurant controller is somewhat completed
-Roadblocks:
+###### Roadblocks:
 * none
 
-####Mason
-Workload:
+#### Mason
+###### Workload:
 * set up APIs to get specific data
-Progress:
+###### Progress:
 * google and yelp have been implemented
-Roadblocks:
+###### Roadblocks:
 * none
 
 ####Kandace
-Workload:
+###### Workload:
 * user, admin, and reservation controller
 * unit and integration testing
-Progress:
+###### Progress:
 * user controller is somewhat completed
-Roadblocks:
+###### Roadblocks:
 * codebuild and copdepipeline
 
-####Alazar
-Workload:
+#### Alazar
+###### Workload:
 * working on website, more functionality
-Progress:
+###### Progress:
 * no progress
-Roadblocks:
+###### Roadblocks:
 * attaching frontend with backend
